@@ -1,6 +1,5 @@
 // API
-export const GOOGLE_REGISTER_API_URL =
-    "http://localhost:8080/api/v1";
+export const GOOGLE_REGISTER_API_URL = "/api/v1";
 
 // Form input styles
 export const GOOGLE_REGISTER_INPUT_CLASS =
