@@ -1,2 +1,4 @@
 .idea/
 backend/config/application.properties
+
+.env

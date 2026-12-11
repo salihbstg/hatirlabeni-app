@@ -1,0 +1,297 @@
+﻿[INFO] Scanning for projects...
+[INFO] Loaded 24817 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] -------------< com.hatirlabeni.user-service:user-service >--------------
+[INFO] Building  0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ user-service ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ user-service ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ user-service ---
+[INFO] skip non existing resourceDirectory C:\Users\salih\Desktop\Projeler\hatirlabeni-app\backend\user-service\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ user-service ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 2 source files with javac [debug parameters release 21] to target\test-classes
+[INFO] Some messages have been simplified; recompile with -Xdiags:verbose to get full output
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[63,25] constructor CreateUserRequest in record com.hatirlabeni.userservice.dtos.user.CreateUserRequest cannot be applied to given types;
+  required: java.util.UUID,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.time.LocalDate
+  found:    java.lang.String,java.lang.String,java.lang.String,boolean,boolean,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String
+  reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[77,20] incompatible types: java.util.UUID cannot be converted to java.lang.Long
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[79,13] cannot find symbol
+  symbol:   method setUsername(java.lang.String)
+  location: variable user of type com.hatirlabeni.userservice.entity.User
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[80,13] cannot find symbol
+  symbol:   method setEmail(java.lang.String)
+  location: variable user of type com.hatirlabeni.userservice.entity.User
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[81,13] cannot find symbol
+  symbol:   method setFullName(java.lang.String)
+  location: variable user of type com.hatirlabeni.userservice.entity.User
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[82,13] cannot find symbol
+  symbol:   method setContactEmail(java.lang.String)
+  location: variable user of type com.hatirlabeni.userservice.entity.User
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[83,13] cannot find symbol
+  symbol:   method setBirthDate(java.time.LocalDateTime)
+  location: variable user of type com.hatirlabeni.userservice.entity.User
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[84,13] cannot find symbol
+  symbol:   method setRegistrationDate(java.time.LocalDateTime)
+  location: variable user of type com.hatirlabeni.userservice.entity.User
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[85,13] cannot find symbol
+  symbol:   method setLastLoginDate(java.time.LocalDateTime)
+  location: variable user of type com.hatirlabeni.userservice.entity.User
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[86,13] cannot find symbol
+  symbol:   method setEnabled(boolean)
+  location: variable user of type com.hatirlabeni.userservice.entity.User
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[87,26] cannot find symbol
+  symbol:   variable ROLE_USER
+  location: class com.hatirlabeni.userservice.enums.Role
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[88,13] cannot find symbol
+  symbol:   method setCreatedDate(java.time.LocalDateTime)
+  location: variable user of type com.hatirlabeni.userservice.entity.User
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[89,13] cannot find symbol
+  symbol:   method setModifiedDate(java.time.LocalDateTime)
+  location: variable user of type com.hatirlabeni.userservice.entity.User
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[102,17] cannot find symbol
+  symbol:   variable ROLE_USER
+  location: class com.hatirlabeni.userservice.enums.Role
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[105,99] cannot find symbol
+  symbol:   variable ROLE_USER
+  location: class com.hatirlabeni.userservice.enums.Role
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[121,40] cannot find symbol
+  symbol:   method username()
+  location: variable result of type com.hatirlabeni.userservice.dtos.user.UserResponse
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[122,52] cannot find symbol
+  symbol:   method email()
+  location: variable result of type com.hatirlabeni.userservice.dtos.user.UserResponse
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[132,62] constructor DuplicateUserException in class com.hatirlabeni.userservice.exception.user.DuplicateUserException cannot be applied to given types;
+  required: java.lang.String
+  found:    java.lang.String,java.lang.String
+  reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[144,62] constructor DuplicateUserException in class com.hatirlabeni.userservice.exception.user.DuplicateUserException cannot be applied to given types;
+  required: java.lang.String
+  found:    java.lang.String,java.lang.String
+  reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[155,24] constructor DuplicateUserException in class com.hatirlabeni.userservice.exception.user.DuplicateUserException cannot be applied to given types;
+  required: java.lang.String
+  found:    java.lang.String,java.lang.String
+  reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[159,46] cannot find symbol
+  symbol:   method getDuplicateType()
+  location: variable exception of type com.hatirlabeni.userservice.exception.user.DuplicateUserException
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[167,24] constructor DuplicateUserException in class com.hatirlabeni.userservice.exception.user.DuplicateUserException cannot be applied to given types;
+  required: java.lang.String
+  found:    java.lang.String,java.lang.String
+  reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[171,44] cannot find symbol
+  symbol:   method getDuplicateType()
+  location: variable exception of type com.hatirlabeni.userservice.exception.user.DuplicateUserException
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[192,22] cannot find symbol
+  symbol:   method setAdmin(boolean)
+  location: variable createRequest of type com.hatirlabeni.userservice.dtos.user.CreateUserRequest
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[193,22] cannot find symbol
+  symbol:   method setContactEmail(java.lang.String)
+  location: variable createRequest of type com.hatirlabeni.userservice.dtos.user.CreateUserRequest
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[194,22] cannot find symbol
+  symbol:   method setBirthDate(java.lang.String)
+  location: variable createRequest of type com.hatirlabeni.userservice.dtos.user.CreateUserRequest
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[195,22] cannot find symbol
+  symbol:   method setRegistrationDate(java.lang.String)
+  location: variable createRequest of type com.hatirlabeni.userservice.dtos.user.CreateUserRequest
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[196,22] cannot find symbol
+  symbol:   method setLastLoginDate(java.lang.String)
+  location: variable createRequest of type com.hatirlabeni.userservice.dtos.user.CreateUserRequest
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[198,26] cannot find symbol
+  symbol:   variable ROLE_USER
+  location: class com.hatirlabeni.userservice.enums.Role
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[209,26] cannot find symbol
+  symbol:   variable ROLE_USER
+  location: class com.hatirlabeni.userservice.enums.Role
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[209,44] cannot find symbol
+  symbol:   method role()
+  location: variable result of type com.hatirlabeni.userservice.dtos.user.UserResponse
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[231,42] constructor CreateUserRequest in record com.hatirlabeni.userservice.dtos.user.CreateUserRequest cannot be applied to given types;
+  required: java.util.UUID,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.time.LocalDate
+  found:    java.lang.String,java.lang.String,java.lang.String,boolean,boolean,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String
+  reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[254,41] constructor CreateUserRequest in record com.hatirlabeni.userservice.dtos.user.CreateUserRequest cannot be applied to given types;
+  required: java.util.UUID,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.time.LocalDate
+  found:    <nulltype>,<nulltype>,<nulltype>,boolean,boolean,<nulltype>,<nulltype>,<nulltype>,<nulltype>,<nulltype>
+  reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[277,22] cannot find symbol
+  symbol:   method setRegistrationDate(java.lang.String)
+  location: variable createRequest of type com.hatirlabeni.userservice.dtos.user.CreateUserRequest
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[278,22] cannot find symbol
+  symbol:   method setLastLoginDate(java.lang.String)
+  location: variable createRequest of type com.hatirlabeni.userservice.dtos.user.CreateUserRequest
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[295,22] cannot find symbol
+  symbol:   method setUsername(java.lang.String)
+  location: variable createRequest of type com.hatirlabeni.userservice.dtos.user.CreateUserRequest
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[296,22] cannot find symbol
+  symbol:   method setFullName(java.lang.String)
+  location: variable createRequest of type com.hatirlabeni.userservice.dtos.user.CreateUserRequest
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[307,45] cannot find symbol
+  symbol:   method username()
+  location: variable result of type com.hatirlabeni.userservice.dtos.user.UserResponse
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[314,22] cannot find symbol
+  symbol:   method setEmail(java.lang.String)
+  location: variable createRequest of type com.hatirlabeni.userservice.dtos.user.CreateUserRequest
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[315,22] cannot find symbol
+  symbol:   method setContactEmail(java.lang.String)
+  location: variable createRequest of type com.hatirlabeni.userservice.dtos.user.CreateUserRequest
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[326,58] cannot find symbol
+  symbol:   method email()
+  location: variable result of type com.hatirlabeni.userservice.dtos.user.UserResponse
+[INFO] 41 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[ERROR] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  6.140 s
+[INFO] Finished at: 2026-12-09T05:40:36+03:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.14.1:testCompile (default-testCompile) on project user-service: Compilation failure: Compilation failure: 
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[63,25] constructor CreateUserRequest in record com.hatirlabeni.userservice.dtos.user.CreateUserRequest cannot be applied to given types;
+[ERROR]   required: java.util.UUID,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.time.LocalDate
+[ERROR]   found:    java.lang.String,java.lang.String,java.lang.String,boolean,boolean,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String
+[ERROR]   reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[77,20] incompatible types: java.util.UUID cannot be converted to java.lang.Long
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[79,13] cannot find symbol
+[ERROR]   symbol:   method setUsername(java.lang.String)
+[ERROR]   location: variable user of type com.hatirlabeni.userservice.entity.User
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[80,13] cannot find symbol
+[ERROR]   symbol:   method setEmail(java.lang.String)
+[ERROR]   location: variable user of type com.hatirlabeni.userservice.entity.User
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[81,13] cannot find symbol
+[ERROR]   symbol:   method setFullName(java.lang.String)
+[ERROR]   location: variable user of type com.hatirlabeni.userservice.entity.User
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[82,13] cannot find symbol
+[ERROR]   symbol:   method setContactEmail(java.lang.String)
+[ERROR]   location: variable user of type com.hatirlabeni.userservice.entity.User
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[83,13] cannot find symbol
+[ERROR]   symbol:   method setBirthDate(java.time.LocalDateTime)
+[ERROR]   location: variable user of type com.hatirlabeni.userservice.entity.User
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[84,13] cannot find symbol
+[ERROR]   symbol:   method setRegistrationDate(java.time.LocalDateTime)
+[ERROR]   location: variable user of type com.hatirlabeni.userservice.entity.User
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[85,13] cannot find symbol
+[ERROR]   symbol:   method setLastLoginDate(java.time.LocalDateTime)
+[ERROR]   location: variable user of type com.hatirlabeni.userservice.entity.User
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[86,13] cannot find symbol
+[ERROR]   symbol:   method setEnabled(boolean)
+[ERROR]   location: variable user of type com.hatirlabeni.userservice.entity.User
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[87,26] cannot find symbol
+[ERROR]   symbol:   variable ROLE_USER
+[ERROR]   location: class com.hatirlabeni.userservice.enums.Role
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[88,13] cannot find symbol
+[ERROR]   symbol:   method setCreatedDate(java.time.LocalDateTime)
+[ERROR]   location: variable user of type com.hatirlabeni.userservice.entity.User
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[89,13] cannot find symbol
+[ERROR]   symbol:   method setModifiedDate(java.time.LocalDateTime)
+[ERROR]   location: variable user of type com.hatirlabeni.userservice.entity.User
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[102,17] cannot find symbol
+[ERROR]   symbol:   variable ROLE_USER
+[ERROR]   location: class com.hatirlabeni.userservice.enums.Role
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[105,99] cannot find symbol
+[ERROR]   symbol:   variable ROLE_USER
+[ERROR]   location: class com.hatirlabeni.userservice.enums.Role
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[121,40] cannot find symbol
+[ERROR]   symbol:   method username()
+[ERROR]   location: variable result of type com.hatirlabeni.userservice.dtos.user.UserResponse
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[122,52] cannot find symbol
+[ERROR]   symbol:   method email()
+[ERROR]   location: variable result of type com.hatirlabeni.userservice.dtos.user.UserResponse
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[132,62] constructor DuplicateUserException in class com.hatirlabeni.userservice.exception.user.DuplicateUserException cannot be applied to given types;
+[ERROR]   required: java.lang.String
+[ERROR]   found:    java.lang.String,java.lang.String
+[ERROR]   reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[144,62] constructor DuplicateUserException in class com.hatirlabeni.userservice.exception.user.DuplicateUserException cannot be applied to given types;
+[ERROR]   required: java.lang.String
+[ERROR]   found:    java.lang.String,java.lang.String
+[ERROR]   reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[155,24] constructor DuplicateUserException in class com.hatirlabeni.userservice.exception.user.DuplicateUserException cannot be applied to given types;
+[ERROR]   required: java.lang.String
+[ERROR]   found:    java.lang.String,java.lang.String
+[ERROR]   reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[159,46] cannot find symbol
+[ERROR]   symbol:   method getDuplicateType()
+[ERROR]   location: variable exception of type com.hatirlabeni.userservice.exception.user.DuplicateUserException
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[167,24] constructor DuplicateUserException in class com.hatirlabeni.userservice.exception.user.DuplicateUserException cannot be applied to given types;
+[ERROR]   required: java.lang.String
+[ERROR]   found:    java.lang.String,java.lang.String
+[ERROR]   reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[171,44] cannot find symbol
+[ERROR]   symbol:   method getDuplicateType()
+[ERROR]   location: variable exception of type com.hatirlabeni.userservice.exception.user.DuplicateUserException
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[192,22] cannot find symbol
+[ERROR]   symbol:   method setAdmin(boolean)
+[ERROR]   location: variable createRequest of type com.hatirlabeni.userservice.dtos.user.CreateUserRequest
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[193,22] cannot find symbol
+[ERROR]   symbol:   method setContactEmail(java.lang.String)
+[ERROR]   location: variable createRequest of type com.hatirlabeni.userservice.dtos.user.CreateUserRequest
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[194,22] cannot find symbol
+[ERROR]   symbol:   method setBirthDate(java.lang.String)
+[ERROR]   location: variable createRequest of type com.hatirlabeni.userservice.dtos.user.CreateUserRequest
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[195,22] cannot find symbol
+[ERROR]   symbol:   method setRegistrationDate(java.lang.String)
+[ERROR]   location: variable createRequest of type com.hatirlabeni.userservice.dtos.user.CreateUserRequest
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[196,22] cannot find symbol
+[ERROR]   symbol:   method setLastLoginDate(java.lang.String)
+[ERROR]   location: variable createRequest of type com.hatirlabeni.userservice.dtos.user.CreateUserRequest
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[198,26] cannot find symbol
+[ERROR]   symbol:   variable ROLE_USER
+[ERROR]   location: class com.hatirlabeni.userservice.enums.Role
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[209,26] cannot find symbol
+[ERROR]   symbol:   variable ROLE_USER
+[ERROR]   location: class com.hatirlabeni.userservice.enums.Role
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[209,44] cannot find symbol
+[ERROR]   symbol:   method role()
+[ERROR]   location: variable result of type com.hatirlabeni.userservice.dtos.user.UserResponse
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[231,42] constructor CreateUserRequest in record com.hatirlabeni.userservice.dtos.user.CreateUserRequest cannot be applied to given types;
+[ERROR]   required: java.util.UUID,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.time.LocalDate
+[ERROR]   found:    java.lang.String,java.lang.String,java.lang.String,boolean,boolean,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String
+[ERROR]   reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[254,41] constructor CreateUserRequest in record com.hatirlabeni.userservice.dtos.user.CreateUserRequest cannot be applied to given types;
+[ERROR]   required: java.util.UUID,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.time.LocalDate
+[ERROR]   found:    <nulltype>,<nulltype>,<nulltype>,boolean,boolean,<nulltype>,<nulltype>,<nulltype>,<nulltype>,<nulltype>
+[ERROR]   reason: actual and formal argument lists differ in length
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[277,22] cannot find symbol
+[ERROR]   symbol:   method setRegistrationDate(java.lang.String)
+[ERROR]   location: variable createRequest of type com.hatirlabeni.userservice.dtos.user.CreateUserRequest
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[278,22] cannot find symbol
+[ERROR]   symbol:   method setLastLoginDate(java.lang.String)
+[ERROR]   location: variable createRequest of type com.hatirlabeni.userservice.dtos.user.CreateUserRequest
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[295,22] cannot find symbol
+[ERROR]   symbol:   method setUsername(java.lang.String)
+[ERROR]   location: variable createRequest of type com.hatirlabeni.userservice.dtos.user.CreateUserRequest
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[296,22] cannot find symbol
+[ERROR]   symbol:   method setFullName(java.lang.String)
+[ERROR]   location: variable createRequest of type com.hatirlabeni.userservice.dtos.user.CreateUserRequest
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[307,45] cannot find symbol
+[ERROR]   symbol:   method username()
+[ERROR]   location: variable result of type com.hatirlabeni.userservice.dtos.user.UserResponse
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[314,22] cannot find symbol
+[ERROR]   symbol:   method setEmail(java.lang.String)
+[ERROR]   location: variable createRequest of type com.hatirlabeni.userservice.dtos.user.CreateUserRequest
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[315,22] cannot find symbol
+[ERROR]   symbol:   method setContactEmail(java.lang.String)
+[ERROR]   location: variable createRequest of type com.hatirlabeni.userservice.dtos.user.CreateUserRequest
+[ERROR] /C:/Users/salih/Desktop/Projeler/hatirlabeni-app/backend/user-service/src/test/java/com/hatirlabeni/userservice/service/impl/UserServiceImplTest.java:[326,58] cannot find symbol
+[ERROR]   symbol:   method email()
+[ERROR]   location: variable result of type com.hatirlabeni.userservice.dtos.user.UserResponse
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
