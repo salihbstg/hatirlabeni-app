@@ -8,7 +8,7 @@ import {
 
 import { useNavigate } from "react-router-dom";
 
-import { categories } from "../../../data/Categories";
+import { categories } from "../../../data/Categories.ts";
 import { AuthContext } from "../../../context/AuthContext";
 import { deleteTokens } from "../../../utils/Token";
 
