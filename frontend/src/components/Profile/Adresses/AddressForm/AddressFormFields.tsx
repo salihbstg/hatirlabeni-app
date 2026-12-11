@@ -1,4 +1,4 @@
-import locations from "../../../../data/Locations";
+import locations from "../../../../data/locations.ts";
 
 import {
   inputClassName,

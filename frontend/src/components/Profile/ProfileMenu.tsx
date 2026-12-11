@@ -1,5 +1,5 @@
 import ProfileMenuCard from "./ProfileMenuCard";
-import { profileMenuItems } from "../../data/ProfileMenuItems";
+import { profileMenuItems } from "../../data/profileMenuItems.ts";
 
 interface ProfileMenuProps {
   activeMenu: string | null;

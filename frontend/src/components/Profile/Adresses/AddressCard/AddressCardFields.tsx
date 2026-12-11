@@ -1,5 +1,5 @@
 import type { Address } from "../../../../types/User";
-import locations from "../../../../data/Locations";
+import locations from "../../../../data/locations.ts";
 
 import {
   inputClassName,
