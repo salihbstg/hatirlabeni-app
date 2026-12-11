@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 
-import { categories } from "../../../data/Categories.ts";
+import { categories } from "../../../data/Categories";
 import DesktopEraDropdown from "./DesktopEraDropdown";
 
 const CategoryMenuDesktop = () => {
